@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1898,7 +1898,7 @@
           "ru": "1.083 выезда в 2026 году, в шести районах"
         },
         "metin": {
-          "tr": "Pine dokunun; o ilçedeki iş sayısını ve ortalama varış süresini görün. Kurgusal demo verileri; gerçek ölçüm değildir.",
+          "tr": "Pine dokunun; o ilçedeki iş sayısını ve ortalama varış süresini görün.; gerçek ölçüm değildir.",
           "en": "Tap a pin to see the job count and average arrival time in that district. Fictional demo figures; not real measurements.",
           "ar": "المس الدبوس لترى عدد الأعمال ومتوسط زمن الوصول في ذلك الحي. بيانات تجريبية افتراضية وليست قياسات حقيقية.",
           "de": "Tippen Sie auf einen Pin, um die Anzahl der Aufträge und die durchschnittliche Ankunftszeit in diesem Bezirk zu sehen. Fiktive Demo-Daten; keine echten Messungen.",
@@ -1924,7 +1924,7 @@
           "ru": "У каждой работы при сдаче есть подтверждение"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية.",
           "de": "Fiktive Demo-Daten.",
@@ -2096,7 +2096,7 @@
           "ru": "У каждой работы при сдаче есть подтверждение"
         },
         "metin": {
-          "tr": "Solda yaptığımız iş, karşısında teslimde elinize geçen ölçüm ya da belge. Belgeler kurgusal demo içeriğidir.",
+          "tr": "Solda yaptığımız iş, karşısında teslimde elinize geçen ölçüm ya da belge. Belgeler.",
           "en": "The job we do, matched with the measurement or document you receive at handover. Documents are fictional demo content.",
           "ar": "العمل الذي ننجزه يقابله القياس أو المستند الذي تستلمه عند التسليم. المستندات محتوى تجريبي افتراضي.",
           "de": "Die Arbeit, die wir leisten, und die Messung oder das Dokument, das Sie bei der Übergabe erhalten. Dokumente sind fiktive Demo-Inhalte.",
@@ -2288,7 +2288,7 @@
             "ru": "В среднем 47 мин"
           },
           "metin": {
-            "tr": "Şehir içi arızada çağrıdan kapıya ortalama süre. Kurgusal demo verileri; gerçek ölçüm değildir.",
+            "tr": "Şehir içi arızada çağrıdan kapıya ortalama süre.; gerçek ölçüm değildir.",
             "en": "Average time from call to door for in-city faults. Fictional demo figures; not real measurements.",
             "ar": "متوسط الوقت من الاتصال حتى الوصول لأعطال داخل المدينة. بيانات تجريبية افتراضية وليست قياسات حقيقية.",
             "de": "Durchschnittliche Zeit vom Anruf bis zur Tür bei Störungen in der Stadt. Fiktive Demo-Daten; keine echten Messungen.",
@@ -2980,7 +2980,7 @@
           "ru": "Amper Elektrik"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -3309,7 +3309,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Amper Elektrik: tesisat, pano, topraklama ve şarj ünitesi; her işte ölçüm tutanağı. Kurgusal demo firma.",
+          "tr": "Amper Elektrik: tesisat, pano, topraklama ve şarj ünitesi; her işte ölçüm tutanağı..",
           "en": "Amper Electric: wiring, panels, earthing and EV chargers; a measurement record with every job. A fictional demo contractor.",
           "ar": "أمبير للكهرباء: تمديدات ولوحات وتأريض وشواحن سيارات؛ محضر قياس مع كل عمل. شركة تجريبية افتراضية.",
           "de": "Amper Elektrik: Installation, Schaltschrank, Erdung und Ladestation; bei jedem Auftrag ein Messprotokoll. Fiktive Demo-Firma.",
@@ -3408,7 +3408,7 @@
         },
         "nlText": {
           "tr": "Pano ve topraklama kontrolü için yılda bir hatırlatma alın. Demo sitede veri saklanmaz.",
-          "en": "Get a yearly reminder for your panel and earthing check. No data is stored on this demo site.",
+          "en": "Get a yearly reminder for your panel and earthing check. No data is stored on this",
           "ar": "احصل على تذكير سنوي بفحص اللوحة والتأريض. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Erhalten Sie einmal im Jahr eine Erinnerung zur Kontrolle von Schaltschrank und Erdung. Auf der Demo-Website werden keine Daten gespeichert.",
           "ru": "Получайте раз в год напоминание о проверке щита и заземления. На демо-сайте данные не сохраняются."
@@ -3621,7 +3621,7 @@
             "ru": "Мы не сдаём работу без замеров"
           },
           "metin": {
-            "tr": "Tesisat, pano ve topraklamada her iş imzalı ölçüm tutanağıyla kapanır. Rakamlar kurgusal demo verisidir.",
+            "tr": "Tesisat, pano ve topraklamada her iş imzalı ölçüm tutanağıyla kapanır. Rakamlar.",
             "en": "Every wiring, panel and earthing job closes with a signed measurement record. Figures are fictional demo data.",
             "ar": "يُغلق كل عمل في التمديدات واللوحات والتأريض بمحضر قياس موقَّع. الأرقام بيانات تجريبية افتراضية.",
             "de": "Bei Installation, Schaltschrank und Erdung wird jede Arbeit mit einem unterzeichneten Messprotokoll abgeschlossen. Die Zahlen sind fiktive Demodaten.",
